@@ -386,3 +386,19 @@ footer p { margin: 0; max-width: 78ch; }
 
 body.landing .brand img { height: 57.5px; }
 body.landing footer img { height: 47.5px; }
+
+/* Identidade externa Arco Motion — candidata aprovada em composição, pendente de QA físico.
+   As demonstrações do editor mantêm seus próprios tokens e cores operacionais. */
+:root {
+  --brand-petroleo: #01363d;
+  --brand-ciano: #12becc;
+  --brand-ciano-claro: #009aac;
+  --brand-gelo: #c4fdff;
+  --brand-laranja: #f97500;
+  --brand-branco: #ffffff;
+}
+.top, footer { background: var(--brand-petroleo); --text: var(--brand-gelo); --cyan: var(--brand-ciano); }
+.top .brand { flex: 0 1 auto; min-width: 0; max-width: 100%; }
+.top .brand img, body.landing .top .brand img { width: clamp(220px, 30vw, 340px); height: auto; max-width: 100%; }
+footer img, body.landing footer img { width: min(280px, 100%); height: auto; }
+.head, .signup { --cyan: var(--brand-ciano); --amber: var(--brand-laranja); --soft: var(--brand-gelo); }
