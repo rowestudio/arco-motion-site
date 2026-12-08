@@ -9,6 +9,20 @@
 <link rel="icon" type="image/svg+xml" href="assets/brandlab-simbolo.svg">
 <link rel="stylesheet" href="css/style.css">
 <style>
+html{scroll-padding-top:96px}
+body.landing .top{position:sticky;top:0;z-index:30;background:var(--bg)}
+body.landing .top .wrap{flex-wrap:nowrap;gap:14px}
+body.landing .top .brand{min-width:0}
+body.landing .top .brand img{max-width:100%;height:auto;width:clamp(154px,35vw,286px)}
+.site-menu{position:relative;flex:none}
+.site-menu summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 12px;color:var(--text);cursor:pointer;list-style:none}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu-icon{width:18px;height:14px;border-block:2px solid currentColor;display:grid;align-items:center}
+.site-menu-icon::after{content:"";border-top:2px solid currentColor}
+.site-menu-panel{position:absolute;inset-inline-end:0;top:calc(100% + 10px);width:min(230px,calc(100vw - 32px));padding:8px;background:var(--bg-2);border:1px solid var(--line-2);border-radius:12px;box-shadow:0 12px 28px #0005}
+.site-menu-panel a{display:block;padding:10px 12px;color:var(--text);text-decoration:none;border-radius:7px}
+.site-menu-panel a:hover,.site-menu-panel a:focus-visible{background:var(--bg)}
+@media(prefers-reduced-motion:no-preference){.site-menu[open] .site-menu-panel{animation:arco-menu-in .18s ease-out}@keyframes arco-menu-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}}
 body.landing .hat{font-size:14px;font-weight:400;letter-spacing:.18em}
 body.landing .hat::before{content:none}
 body.landing main h1,body.landing main h2{letter-spacing:-.015em;line-height:1.14}
@@ -60,12 +74,15 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
     <a class="brand" href="#topo" aria-label="Arco Motion — início">
       <img src="assets/brandlab-assinatura.svg" width="179" height="34" alt="Arco Motion">
     </a>
-    <nav class="nav landing-nav" aria-label="Páginas">
+    <details class="site-menu">
+      <summary><span class="site-menu-icon" aria-hidden="true"></span>Menu</summary>
+      <nav class="site-menu-panel" aria-label="Páginas">
       <a href="#kenburns">Ken Burns</a>
       <a href="#exemplos">Exemplos</a>
       <a href="#recursos">Recursos</a>
       <a href="#lista">Lançamento</a>
     </nav>
+    </details>
   </div>
 </header>
 
@@ -491,6 +508,21 @@ signup.addEventListener('submit', event => {
   message.textContent = english ? 'Mailchimp opens in another tab to show the result.' : 'O Mailchimp abre em outra aba para mostrar o resultado.';
 });
 
+})();
+</script>
+<script>
+(() => {
+  const menu = document.querySelector('.site-menu');
+  menu.querySelectorAll('nav a').forEach(link => link.addEventListener('click', () => { menu.open = false; }));
+  document.addEventListener('click', event => {
+    if (menu.open && !menu.contains(event.target)) menu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.open) {
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    }
+  });
 })();
 </script>
 </body>
