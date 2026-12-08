@@ -6,8 +6,32 @@
 <title>Arco Motion — Sua obra. Seu olhar. Agora em movimento</title>
 <meta name="description" content="Arco Motion: mostre ilustração, pintura e fotografia em movimento nas redes sociais e no portfólio, sem imprimir nem filmar a obra.">
 <meta name="theme-color" content="#24262b">
-<link rel="icon" type="image/png" href="assets/arcomotion-simbolo.png">
+<link rel="icon" type="image/svg+xml" href="assets/brandlab-simbolo.svg">
 <link rel="stylesheet" href="css/style.css">
+<style>
+body.landing{--bg:#011f24;--bg-2:#01363d;--panel:#01363d;--line:#23515a;--line-2:#376671;--cyan:#00f8ff;--amber:#f97500;--soft:#73e7f2}
+body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f24}
+.arco-registration{color-scheme:only light;color:#163b42;background-color:#303238;font:16px/1.5 system-ui;accent-color:#005767}
+.arco-registration *{box-sizing:border-box}
+.arco-registration{max-width:600px;margin:0 auto;background-color:#fff;padding:clamp(20px,5vw,40px);border:1px solid #d6e6e8;border-radius:22px}
+.arco-registration header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.arco-registration img{width:min(310px,100%);height:auto;background-color:#fff}
+.arco-registration h3{color:#005767;font-size:clamp(26px,6vw,40px);line-height:1.1;margin:24px 0 12px}
+.arco-registration p{margin:0 0 18px}
+.arco-registration small{display:block;color:#315b63}
+.arco-registration header{border-bottom:2px solid #f97500;padding-bottom:12px}
+.arco-registration label{display:block;margin:10px 0}
+.arco-registration input:not([type=checkbox]),.arco-registration select,.arco-registration textarea{display:block;width:100%;margin-top:5px;border:1px solid #96b4ba;border-radius:8px;padding:9px 12px;background:white;color:inherit;font:inherit}
+.arco-registration header select{width:auto}
+.arco-registration fieldset{border:0;padding:0;margin:18px 0}
+.arco-registration legend{font-weight:700}
+.arco-registration #arco-details{background:#eefafa;padding:16px;border:1px solid #c8e4e8;border-radius:12px}
+.arco-registration #arco-details legend{padding:0 6px;background:#eefafa;border-radius:6px}
+.arco-registration button{font:inherit;font-weight:700;background:#005767;color:white;border:0;border-radius:9px;padding:12px 18px;margin-top:16px}
+.arco-registration :focus-visible{outline:3px solid #007189;outline-offset:3px}
+.arco-registration #arco-message:not(:empty){margin-top:12px}
+.arco-registration{text-align:left;background-color:#fff}
+</style>
 </head>
 <body class="landing">
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -15,11 +39,11 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#topo" aria-label="Arco Motion — início">
-      <img src="assets/arco-motion-fundo-escuro.svg" width="382" height="100" alt="Arco Motion">
+      <img src="assets/brandlab-assinatura.svg" width="179" height="34" alt="Arco Motion">
     </a>
     <nav class="nav landing-nav" aria-label="Páginas">
       <a href="#exemplos">Exemplos</a>
-      <a href="recursos.html">Recursos</a>
+      <a href="#introducao-recursos">Recursos</a>
       <a href="#lista">Lançamento</a>
     </nav>
   </div>
@@ -33,7 +57,7 @@
       <p class="hat">Portfólio em movimento</p>
       <h1 id="h-hero">Sua obra. Seu olhar. <span class="cy">Agora em movimento.</span></h1>
       <p>Transforme ilustrações, fotos e outras obras prontas em conteúdo em movimento. Escolha o que mostrar, por onde o olhar passa e onde ele faz uma pausa.</p>
-    <div class="cta landing-actions"><a class="btn" href="#lista">Quero testar o beta</a><a href="recursos.html">Ver recursos</a></div>
+    <div class="cta landing-actions"><a class="btn" href="#lista">Quero testar o beta</a><a href="#introducao-recursos">Ver recursos</a></div>
     </div>
     <div class="media">
       <div class="player" data-motion="hero" data-aspect="16/9" data-id="hero" data-autoplay="1" data-title="Estudo de movimento: câmera percorrendo uma paisagem ilustrada"></div>
@@ -72,7 +96,275 @@
     <div class="head">
       <h2 id="h-destaques">O movimento segue o seu olhar.</h2>
       <p>Escolha os enquadramentos, desenhe o percurso, ajuste o ritmo e as pausas. Use camadas e parallax para dar profundidade à cena.</p>
-      <div class="cta"><a class="btn" href="recursos.html">Explorar os recursos</a></div>
+      <div class="cta"><a class="btn" href="#introducao-recursos">Explorar os recursos</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="s hero" id="introducao-recursos" aria-labelledby="h-recursos-page">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-recursos-page">Recursos do <span class="cy">Arco Motion</span></h2>
+      <p>Experimente os estudos de enquadramento, percurso, ritmo e profundidade. As animações explicam esses conceitos com esquemas ilustrados.</p>
+      <nav class="cta landing-actions" aria-label="Explorar por assunto">
+        <a href="#kenburns">Enquadramento, percurso e ritmo</a>
+        <a href="#camadas">Camadas e parallax</a>
+        <a href="#midias">Formatos e fluxo de trabalho</a>
+        <a href="#templates">Templates e comunidade</a>
+        <a href="#ia">Inteligência artificial</a>
+        <a href="#exemplos">Galeria de exemplos</a>
+      </nav>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="kenburns" aria-labelledby="h-kb">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Enquadramentos</p>
+      <h2 id="h-kb">Ken Burns. <span class="sub">Livre e com controle.</span></h2>
+      <p>A maioria dos programas de Ken Burns trabalha com apenas dois enquadramentos: um de partida e um de chegada. No Arco é livre e com controle. Use vários enquadramentos da mesma obra. Por enquanto, são até 30 Frames por filme. Você pode girar cada um e construir movimentos em curva. O olhar passa por onde você quer, na sequência que você decide. No estudo abaixo, quatro.</p>
+    </div>
+    <div class="media">
+      <div class="pair">
+        <div><div class="ovwrap sq" id="kb-ov"></div><p class="cap"><b>Uma obra quadrada</b> para um filme retangular: o formato da imagem não precisa ser o do filme. Os quatro Frames 16:9 entram um a um, são selecionados e escalados juntos, e então o filme toca. Ao reproduzir, o retângulo claro mostra a câmera.</p></div>
+        <div><div class="player" id="kb-pl" data-motion="kenburns" data-aspect="16/9" data-title="Estudo de movimento: quatro enquadramentos da mesma obra"></div>
+          <div class="chips" id="kb-chips" role="group" aria-label="Ir para o Frame (enquadramento)"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="mao" aria-labelledby="h-mao">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Curvas e percursos</p>
+      <h2 id="h-mao">O movimento segue a sua mão.</h2>
+      <p>No Lápis, você desenha com o dedo e o aplicativo interpreta as curvas. Na Caneta, você cria cada ponto, e cada ponto é um Frame. O traço não precisa ser literal: a câmera segue a sua linguagem. A obra não é alterada: o movimento é só de apresentação, sem deformar a imagem e sem inventar partes que ela não tem.</p>
+    </div>
+    <div class="media">
+      <div class="chips" style="margin:0 0 14px" role="group" aria-label="Tipo de percurso">
+        <button class="chip" type="button" id="m-hand" aria-pressed="true">Lápis · desenho com o dedo</button>
+        <button class="chip" type="button" id="m-vec" aria-pressed="false">Caneta · ponto a ponto</button>
+      </div>
+      <div class="pair">
+        <div><div class="ovwrap" id="mao-ov"></div><p class="cap"><b>Como o desenho acontece no app:</b> toque em + e escolha Lápis ou Caneta. No Lápis, o app interpreta a curva que você desenha com o dedo. Na Caneta, você cria cada ponto, e cada ponto é um Frame. Os Frames novos entram depois do Frame de origem e se ligam ao seguinte. Reconstrução animada, não uma captura.</p></div>
+        <div><div class="player" id="mao-pl" data-motion="hand" data-aspect="16/9" data-title="Estudo de movimento: câmera seguindo um percurso desenhado"></div><p class="cap"><b>O que a câmera mostra</b>: o recorte de cada Frame, passando pelos mesmos pontos desenhados ao lado: casas, igreja, moinho, farol e barco.</p></div>
+      </div>
+      <p class="hat" style="margin:28px 0 12px">Fidelidade ao seu trabalho</p>
+      <ul class="checks">
+        <li><b>Sem deformar</b>A imagem mantém a proporção em qualquer ponto do percurso.</li>
+        <li><b>Sem inventar</b>Nenhuma parte nova é gerada: só se mostra o que a obra já tem.</li>
+        <li><b>Apresentação não destrutiva</b>O movimento age na exibição, não no desenho original.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="tempo" aria-labelledby="h-tempo">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Tempo e fluidez</p>
+      <h2 id="h-tempo">O aplicativo cuida do ritmo.</h2>
+      <p>Velocidade constante, movimento inteligente e easing: três jeitos de decidir como a câmera se move entre os Frames, sem você calcular nada.</p>
+    </div>
+    <div class="media">
+      <div class="flow f3 nolink" role="list" aria-label="Tempo e fluidez do movimento">
+        <article class="step" role="listitem"><div class="vis" data-vis="speed"></div><h3>Velocidade constante</h3><p>Frames a distâncias diferentes pedem tempos diferentes: o trecho longo leva mais. O aplicativo recalcula os tempos para você, e a câmera segue sem acelerar nem frear.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="smart"></div><h3>Movimento inteligente</h3><p>Sem ele, a câmera acelera, freia e muda de velocidade de uma vez a cada Frame. Com ele, o aplicativo faz uma média das velocidades entre os trechos e o movimento flui sem trancos. O percurso que você desenhou continua o mesmo.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="ease"></div><h3>Easing: aceleração e desaceleração</h3><p>Easing é o jeito como a velocidade muda no caminho. Linear é a mesma velocidade o tempo todo. Com easing, a câmera começa devagar, ganha velocidade no meio e desacelera ao chegar.</p></article>
+      </div>
+      <p class="media-note">Esquemas animados para explicar a ideia, não capturas do aplicativo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="camadas" aria-labelledby="h-cam">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Camadas e profundidade</p>
+      <h2 id="h-cam">Parallax. <span class="sub">Cada camada no seu ritmo.</span></h2>
+      <p>Coloque várias imagens na mesma cena, até 30 camadas: fundo, elementos do meio, detalhes na frente. Quando a câmera se move, cada camada acompanha num ritmo diferente e a obra ganha profundidade.</p>
+    </div>
+    <div class="media">
+      <div class="pair">
+        <div><div class="xl" id="xl"></div><p class="cap"><b>Quatro camadas neste exemplo, e o Arco aceita até 30.</b> Aqui elas aparecem separadas em profundidade. A camada selecionada (contorno ciano) é movida em profundidade, uma de cada vez. Na câmera em movimento, as mais próximas se deslocam mais e as mais distantes, menos: é isso que cria a sensação de espaço.</p></div>
+        <div><div class="player" id="par-pl" data-motion="parallax" data-aspect="16/10" data-title="Estudo de movimento: parallax entre camadas"></div>
+          <div class="sw"><button type="button" role="switch" aria-checked="true" id="par-sw" aria-labelledby="par-lbl"></button><span id="par-lbl">Parallax ligado</span></div>
+          <p class="cap">O estudo passa por quatro enquadramentos. Desligue o parallax e compare: sem ele, todas as camadas andam juntas.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="midias" aria-labelledby="h-mid">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Redes sociais</p>
+      <h2 id="h-mid">Crie para várias mídias.</h2>
+      <p>A mesma obra enquadrada nas proporções de YouTube, TikTok, Stories e posts do Instagram. O Arco trabalha as proporções; publicar em cada plataforma continua com você.</p>
+    </div>
+    <div class="media">
+      <div class="fmts" id="fmts"></div>
+      <div id="fmts-bar"></div>
+      <p class="media-note">Proporções, não formatos de arquivo. Estudo ilustrado, sem publicação automática em nenhuma plataforma.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="tutorial" aria-labelledby="h-tutorial">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Como funciona</p>
+      <h2 id="h-tutorial">Intuitivo. <span class="sub">Do jeito que deveria ser.</span></h2>
+      <p>Escolha o formato, monte a cena e desenhe o movimento. Reproduza, refine os ajustes e exporte o filme para salvar ou compartilhar.</p>
+    </div>
+    <div class="media">
+      <div class="flow f6" role="list" aria-label="Seis passos do Arco Motion">
+        <article class="step" role="listitem"><div class="vis" data-vis="format"></div><span class="num" aria-hidden="true">1</span><h3>Escolha o formato</h3><p>Rede social ou tela: a proporção do seu filme.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="image"></div><span class="num" aria-hidden="true">2</span><h3>Monte o seu cenário</h3><p>Traga suas imagens para o palco. Você pode usar camadas e profundidade.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="plan"></div><span class="num" aria-hidden="true">3</span><h3>Posicione os Frames e desenhe o movimento</h3><p>Cada Frame é um enquadramento. A curva liga um ao outro.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="play"></div><span class="num" aria-hidden="true">4</span><h3>Reproduza</h3><p>Acompanhe o movimento pelos Frames e veja, ao mesmo tempo, o filme que ele produz.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="adjust"></div><span class="num" aria-hidden="true">5</span><h3>Refine o movimento</h3><p>Ajuste enquadramentos, rotações, escala, posição e pausas.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="export"></div><span class="num" aria-hidden="true">6</span><h3>Exporte e compartilhe</h3><p>Ao exportar, escolha salvar o filme no app Fotos ou compartilhá-lo pelo menu do iPhone.</p></article>
+      </div>
+      <p class="media-note">Esquemas ilustrativos feitos sobre uma obra de estudo. A exportação e as opções de compartilhamento são representações.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="atencao" aria-labelledby="h-at">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Atenção ao detalhe</p>
+      <h2 id="h-at">Você é o diretor do seu palco.</h2>
+      <p>Chame a atenção para o que importa com textos, setas, formas e GIFs, e junte imagens num clipe.</p>
+    </div>
+    <div class="media">
+      <div class="pair">
+        <div>
+          <div class="player" data-motion="dir" data-aspect="16/10" data-overlay="dir" data-title="Estudo: texto, seta e GIF entrando no mesmo quadro"></div>
+          <ol class="dsteps" id="dir-steps"><li><b>1 · Texto</b> explica o que é: o sol, a casa.</li><li><b>2 · Seta</b> leva o olhar a um detalhe.</li><li><b>3 · GIF</b> anima um ponto da imagem.</li></ol>
+        </div>
+        <div>
+          <div class="player" data-motion="clip" data-aspect="16/10" data-overlay="clip" data-title="Estudo: o dia raiando, três imagens transformadas em um clipe"></div>
+          <h3 style="margin:14px 0 4px">Clipe de imagens</h3><p class="cap" style="margin:0">Importe três imagens e transforme em um clipe. Aqui, o dia raiando: madrugada, amanhecer e manhã.</p>
+        </div>
+      </div>
+      <p class="media-note">Estudos ilustrados. O GIF é um adesivo animado de exemplo, e o clipe é uma sequência de três imagens, não um vídeo importado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="templates" aria-labelledby="h-tpl">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Templates</p>
+      <h2 id="h-tpl">Templates e exemplos prontos.</h2>
+      <p>Comece por um movimento pronto e adapte à sua obra. Esta é a biblioteca inicial; novos movimentos rápidos ainda estão sendo preparados.</p>
+    </div>
+    <div class="media">
+      <div class="grid g4">
+        <article class="card"><div class="player compact" data-motion="tzoomin" data-aspect="4/3" data-title="Estudo: zoom in"></div><h3>Zoom in</h3><p>Da cena inteira até um detalhe.</p></article>
+        <article class="card"><div class="player compact" data-motion="tzoomout" data-aspect="4/3" data-title="Estudo: zoom out"></div><h3>Zoom out</h3><p>Do detalhe ao conjunto.</p></article>
+        <article class="card"><div class="player compact" data-motion="tperc" data-aspect="4/3" data-title="Estudo: percurso"></div><h3>Percurso</h3><p>Passa por vários pontos da obra.</p></article>
+        <article class="card"><div class="player compact" data-motion="tpan" data-aspect="4/3" data-title="Estudo: panorâmica com parallax"></div><h3>Panorâmica com parallax</h3><p>Desliza de lado com camadas.</p></article>
+      </div>
+      <p class="media-note">Um de cada vez: ao iniciar um estudo, o anterior pausa. São estudos ilustrados, não os arquivos reais da biblioteca.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="comunidade" aria-labelledby="h-com">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Comunidade</p>
+      <h2 id="h-com">Use o poder da comunidade.</h2>
+      <p>Movimentos e efeitos são compartilhados por usuários do aplicativo. Em formato JSON, você importa e adapta à sua obra.</p>
+    </div>
+    <div class="media">
+      <div class="flow f4" role="list" aria-label="Fluxo de compartilhamento de movimentos">
+        <article class="step" role="listitem"><div class="vis" data-vis="choose"></div><span class="num" aria-hidden="true">1</span><h3>Inspire-se</h3><p>Encontre um movimento que se adapte à sua imagem.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="file"></div><span class="num" aria-hidden="true">2</span><h3>Obter o arquivo</h3><p>Copie o texto ou salve o arquivo.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="import"></div><span class="num" aria-hidden="true">3</span><h3>Importar</h3><p>Você pode importar um movimento ou um arquivo. É só copiar e colar.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="adapt"></div><span class="num" aria-hidden="true">4</span><h3>Adaptar</h3><p>Selecione todos os Frames (enquadramentos). Ajuste e escale o grupo ou cada um individualmente.</p></article>
+      </div>
+    </div>
+    <div class="media">
+      <div class="grid g3" id="com-grid">
+        <article class="card"><div class="player compact" data-motion="c1" data-aspect="16/10" data-title="Estudo: respiração lenta"></div><h3>Respiração lenta</h3><p>Aproxima e afasta devagar.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+        <article class="card"><div class="player compact" data-motion="c2" data-aspect="16/10" data-title="Estudo: varredura horizontal"></div><h3>Varredura horizontal</h3><p>Corre a obra de ponta a ponta.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+        <article class="card"><div class="player compact" data-motion="c3" data-aspect="16/10" data-title="Estudo: aproximação em arco"></div><h3>Aproximação em arco</h3><p>Chega ao detalhe fazendo uma curva.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+        <article class="card"><div class="player compact" data-motion="c4" data-aspect="16/10" data-title="Estudo: entrada em camadas"></div><h3>Entrada em camadas</h3><p>Camadas que se afastam ao entrar.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+        <article class="card"><div class="player compact" data-motion="c5" data-aspect="16/10" data-title="Estudo: subida"></div><h3>Subida</h3><p>Sobe pela obra em diagonal.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+        <article class="card"><div class="player compact" data-motion="c6" data-aspect="16/10" data-title="Estudo: foco no círculo"></div><h3>Foco no círculo</h3><p>Abre em geral e fecha num ponto.</p><div class="tagrow"><span class="pill">Exemplo editorial</span></div></article>
+      </div>
+      <p class="media-note"><b>Exemplos do estúdio.</b> Estes movimentos não vêm da comunidade: são estudos nossos, usados como amostra. Depois serão substituídos por filmes e movimentos reais, cada um com um link para o arquivo, para copiar e colar. Hoje não há comunidade integrada, autores, contagens nem arquivos para baixar nesta página.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="ia" aria-labelledby="h-ia">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Inteligência artificial</p>
+      <h2 id="h-ia">Descreva o movimento.<br><span class="sub">A IA trabalha por você.</span></h2>
+      <p>Criamos e treinamos um agente especializado na criação de filmes e movimentos de câmera. Você descreve a sua cena e envia a sua imagem, e a inteligência faz tudo por você. Depois, é só refinar o resultado.</p>
+    </div>
+    <div class="status" role="note"><b>Em preparação</b><span>O agente especializado está em preparação e deve chegar junto com o lançamento. A forma de acesso e os planos ainda não foram definidos.</span></div>
+    <div class="media">
+      <div class="flow f3 nolink" role="list" aria-label="Fluxo previsto com IA">
+        <article class="step" role="listitem"><div class="vis" data-vis="prompt"></div><span class="num" aria-hidden="true">1</span><h3>Descreva a cena e envie a imagem</h3><p>Em palavras, o movimento que você imagina.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="result"></div><span class="num" aria-hidden="true">2</span><h3>O agente cria o movimento</h3><p>O agente cria o texto que descreve o movimento ou a cena. Você usa como quiser.</p></article>
+        <article class="step" role="listitem"><div class="vis" data-vis="edit"></div><span class="num" aria-hidden="true">3</span><h3>Você refina o resultado</h3><p>A resposta é só o ponto de partida: ajuste Frames e percurso do seu jeito.</p></article>
+      </div>
+      <p class="media-note">Ilustração do fluxo previsto, não uma função disponível. O prompt é um exemplo de texto e o movimento é um estudo ilustrado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="recursos" aria-labelledby="h-rec">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Recursos</p>
+      <h2 id="h-rec">Principais recursos.</h2>
+      <p>Da composição ao movimento, com controle sobre os enquadramentos e o tempo.</p>
+    </div>
+    <div class="rec">
+<div class="rcol">
+<section style="order:1" aria-label="Composição e criação"><h3><span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5" opacity=".5"/></svg></span>Composição e criação</h3><ul><li>Parallax simples</li><li>Profundidade dos ativos e organização em até 30 camadas</li><li>Importação de GIFs animados</li><li>Criação de movie clips a partir de imagens</li><li>Textos, setas e formas editáveis</li><li>Criação e edição diretamente na tela do celular</li></ul></section>
+<section style="order:3" aria-label="Tempo e apresentação"><h3><span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M10 9.2v4.6l4-2.3-4-2.3Z"/><path d="M8 21h8"/></svg></span>Tempo e apresentação</h3><ul><li>Vínculo temporal entre câmera e objetos, mantendo os eventos no momento certo ao alterar a duração</li><li>Edição proporcional do tempo, preservando a relação entre os movimentos</li><li>Aceleração e redução da velocidade</li><li>Loop e repetição automática do movimento</li><li>Apresentação em diferentes proporções de tela</li></ul></section>
+</div>
+<div class="rcol">
+<section style="order:2" aria-label="Movimento e enquadramentos"><h3><span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c5 0 3-12 8-12s3 12 8 12"/><circle cx="4" cy="18" r="1.6"/><circle cx="12" cy="6" r="1.6"/><circle cx="20" cy="18" r="1.6"/></svg></span>Movimento e enquadramentos</h3><ul><li>Movimentos prontos para usar e adaptar</li><li>Efeito de tremor natural</li><li>Inserção de Frames pelo Stage, na disposição que você preferir</li><li>Velocidade constante: o aplicativo mantém a velocidade ao longo do percurso, conforme você posiciona os Frames</li><li>Movimento inteligente: evita trancos e aplica easing quando necessário</li><li>Ajustes personalizados de easing, globais ou locais</li><li>Desenho do movimento com o dedo</li><li>Edição de percursos com curvas vetoriais</li><li>Controle de rotação e escala durante o movimento</li><li>Organização e edição conjunta de grupos de enquadramentos</li><li>Até 30 Frames (enquadramentos) por filme, por enquanto</li></ul></section>
+<section style="order:4" aria-label="Troca e criação com IA"><h3><span class="ric" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 4.6L18.5 9.5l-4.7 1.9L12 16l-1.8-4.6L5.5 9.5l4.7-1.9L12 3Z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8.8-2Z"/></svg></span>Troca e criação com IA</h3><ul><li>Compartilhamento de movimentos e contribuições da comunidade</li><li>Troca de arquivos de movimento em JSON</li><li class="prep">Geração de movimentos com inteligência artificial <span class="tag pend">Em preparação para o lançamento</span></li></ul></section>
+</div>
+</div>
+  </div>
+</section>
+
+<section class="s" id="feed" aria-labelledby="h-feed">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Potencial de marketing</p>
+      <h2 id="h-feed">O movimento atrai o olhar.</h2>
+      <p>Pesquisas de atenção visual indicam que o que se move tende a ser percebido antes do que está parado, principalmente quando a pessoa está só navegando. No feed, onde cada imagem disputa poucos segundos, esse primeiro olhar importa. Segurar o olhar depende de quem faz o movimento: de onde ele começa, o que mostra e onde para. Com o Arco, você cuida do primeiro olhar e do que vem depois, e deixa a obra como ela é.</p>
+    </div>
+    <div class="media">
+      <div style="max-width:880px;margin:0 auto 6px">
+        <div class="player" data-motion="zoom" data-aspect="16/9" data-autoplay="1" data-id="zoom" data-title="Estudo de movimento: a obra inteira, parada, e depois um zoom rápido no detalhe"></div>
+        <p class="cap" style="text-align:center">Primeiro o quadro inteiro, parado. Depois um zoom rápido leva o olhar ao detalhe.</p>
+      </div>
+      <p class="media-note">Fonte: Hong, Cheung e Thong (2021), <i>Journal of the Association for Information Systems</i>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s closing" aria-labelledby="h-interesse">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="h-interesse">Quer experimentar com suas obras?</h2>
+      <div class="cta"><a class="btn" href="#lista">Tenho interesse no Arco Motion</a></div>
     </div>
   </div>
 </section>
@@ -85,11 +377,33 @@
       <p>Escolha como você quer acompanhar o Arco Motion.</p>
     </div>
     <div class="media">
-      <img class="sym" src="assets/arcomotion-simbolo.png" width="801" height="801" alt="">
-      <div class="signup">
-        <a class="btn" href="inscricao.html">Abrir formulário de inscrição</a>
-        <p class="media-note">Escolha seu idioma no formulário.</p>
-      </div>
+      <img class="sym" src="assets/brandlab-simbolo.svg" width="120" height="120" alt="">
+      <div class="arco-registration" lang="pt-BR">
+<header><img alt="Arco Motion" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzYuNTEyNTI5OTkyMDkzNSIgaGVpZ2h0PSIzMi4zMjM2Njk1MjA1Njg4NSIgdmlld0JveD0iMCAwIDE3Ni41MTI1Mjk5OTIwOTM1IDMyLjMyMzY2OTUyMDU2ODg1Ij48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyIDcuNzY1MjgzNTgzODMxNzg3NSkiID48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMzAuMTAwNDAwOTI0NjgyNjE3IC0xNS40NjY4OTk4NzE4MjYxNzIpIiA+PGcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KCjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43MjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDM0LjA5ODgxNiUsIDQwLjM5OTE3JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxMzIzNzggLTAuMDAxMjMyNjcgTCAtMC4wMDEzMjM3OCA2Ljc2Mjg4NSBDIC0wLjAwMTMyMzc4IDguOTMzNTQ4IDEuNzU5NjMyIDEwLjY5NDUwNCAzLjkzMDI5NSAxMC42OTQ1MDQgTCA2LjYxMzA5MyAxMC42OTQ1MDQgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgNDYuNTI0NzUsIDMwLjU0MTc0NikiLz4KCgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNzI2IiBzdHJva2UtbGluZWNhcD0iYnV0dCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDM0LjA5ODgxNiUsIDQwLjM5OTE3JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxNTk3MjggMC4wMDE3NDI5IEwgLTIuOTkxNjc2IDAuMDAxNzQyOSBDIC01LjE2MjMzOSAwLjAwMTc0MjkgLTYuOTE5MzU1IDEuNzU4NzU5IC02LjkxOTM1NSAzLjkyOTQyMiBMIC02LjkxOTM1NSA2Ljg4Nzk4NSBDIC02LjkxOTM1NSA5LjA1ODY0OCAtNS4xNjIzMzkgMTAuODE5NjA0IC0yLjk5MTY3NiAxMC44MTk2MDQgTCAtMC4wMDE1OTcyOCAxMC44MTk2MDQgQyAyLjE2OTA2NiAxMC44MTk2MDQgMy45MzAwMjEgOS4wNTg2NDggMy45MzAwMjEgNi44ODc5ODUgTCAzLjkzMDAyMSAzLjkyOTQyMiBDIDMuOTMwMDIxIDEuNzU4NzU5IDIuMTY5MDY2IDAuMDAxNzQyOSAtMC4wMDE1OTcyOCAwLjAwMTc0MjkgWiBNIC0wLjAwMTU5NzI4IDAuMDAxNzQyOSAiIHRyYW5zZm9ybT0ibWF0cml4KDAuOTkxNTYsIDAsIDAsIC0wLjk5MTU2LCA3NC43ODI4MzQsIDMwLjY2NTc5MSkiLz4KCgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNzI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIHN0cm9rZT0icmdiKDAlLCAzNC4wOTg4MTYlLCA0MC4zOTkxNyUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIC0wLjAwMTE4MTMxIDAuMDAxNzQyOSBMIC0wLjAwMTE4MTMxIDYuODg3OTg1IEMgLTAuMDAxMTgxMzEgOS4wNTg2NDggLTEuNzU4MTk3IDEwLjgxOTYwNCAtMy45MzI4IDEwLjgxOTYwNCBMIC01LjQ2NTI2NSAxMC44MTk2MDQgQyAtOC40Mzk1ODUgMTAuODE5NjA0IC0xMC44NTA1NTggOC40MDg2MzEgLTEwLjg1MDU1OCA1LjQzNDMxIEMgLTEwLjg1MDU1OCAyLjQzMjQxMyAtOC40MTk4ODggMC4wMDE3NDI5IC01LjQxNzk5MSAwLjAwMTc0MjkgTCAtNC43OTU1NSAwLjAwMTc0MjkgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgNDIuMzA1ODU5LCAzMC42NjU3OTEpIi8+CgoKPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjcyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYigwJSwgMzQuMDk4ODE2JSwgNDAuMzk5MTclKSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTSAtMC4wMDA5NjEyMDkgMC4wMDE3NDI5IEwgLTQuNDUyNTk0IDAuMDAxNzQyOSBDIC02LjYyMzI1NyAwLjAwMTc0MjkgLTguMzg0MjEyIDEuNzU4NzU5IC04LjM4NDIxMiAzLjkyOTQyMiBMIC04LjM4NDIxMiA2Ljg4Nzk4NSBDIC04LjM4NDIxMiA5LjA1ODY0OCAtNi42MjMyNTcgMTAuODE5NjA0IC00LjQ1MjU5NCAxMC44MTk2MDQgTCAtMC4wMDA5NjEyMDkgMTAuODE5NjA0ICIgdHJhbnNmb3JtPSJtYXRyaXgoMC45OTE1NiwgMCwgMCwgLTAuOTkxNTYsIDY0LjM5MTU3OCwgMzAuNjY1NzkxKSIvPgoKCjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43MjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDYwLjM5ODg2NSUsIDY3LjI5ODg4OSUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIDAuMDAwMTY5NDE1IDAuMDAxNzQyOSBMIC0yLjk4OTkwOSAwLjAwMTc0MjkgQyAtNS4xNjA1NzMgMC4wMDE3NDI5IC02LjkyMTUyOCAxLjc1ODc1OSAtNi45MjE1MjggMy45Mjk0MjIgTCAtNi45MjE1MjggNi44ODc5ODUgQyAtNi45MjE1MjggOS4wNTg2NDggLTUuMTYwNTczIDEwLjgxOTYwNCAtMi45ODk5MDkgMTAuODE5NjA0IEwgMC4wMDAxNjk0MTUgMTAuODE5NjA0IEMgMi4xNzA4MzMgMTAuODE5NjA0IDMuOTMxNzg4IDkuMDU4NjQ4IDMuOTMxNzg4IDYuODg3OTg1IEwgMy45MzE3ODggMy45Mjk0MjIgQyAzLjkzMTc4OCAxLjc1ODc1OSAyLjE3MDgzMyAwLjAwMTc0MjkgMC4wMDAxNjk0MTUgMC4wMDE3NDI5IFogTSAwLjAwMDE2OTQxNSAwLjAwMTc0MjkgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgMTE0LjcwMjk1NywgMzAuNjY1NzkxKSIvPgoKCjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43MjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDYwLjM5ODg2NSUsIDY3LjI5ODg4OSUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIDAuMDAwOTIyMTczIDAuMDAxNzQyOSBMIC0yLjk4OTE1NyAwLjAwMTc0MjkgQyAtNS4xNTk4MiAwLjAwMTc0MjkgLTYuOTIwNzc1IDEuNzU4NzU5IC02LjkyMDc3NSAzLjkyOTQyMiBMIC02LjkyMDc3NSA2Ljg4Nzk4NSBDIC02LjkyMDc3NSA5LjA1ODY0OCAtNS4xNTk4MiAxMC44MTk2MDQgLTIuOTg5MTU3IDEwLjgxOTYwNCBMIDAuMDAwOTIyMTczIDEwLjgxOTYwNCBDIDIuMTcxNTg1IDEwLjgxOTYwNCAzLjkzMjU0MSA5LjA1ODY0OCAzLjkzMjU0MSA2Ljg4Nzk4NSBMIDMuOTMyNTQxIDMuOTI5NDIyIEMgMy45MzI1NDEgMS43NTg3NTkgMi4xNzE1ODUgMC4wMDE3NDI5IDAuMDAwOTIyMTczIDAuMDAxNzQyOSBaIE0gMC4wMDA5MjIxNzMgMC4wMDE3NDI5ICIgdHJhbnNmb3JtPSJtYXRyaXgoMC45OTE1NiwgMCwgMCwgLTAuOTkxNTYsIDE0My4zNzc5OTIsIDMwLjY2NTc5MSkiLz4KCgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNzI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIHN0cm9rZT0icmdiKDAlLCA2MC4zOTg4NjUlLCA2Ny4yOTg4ODklKSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTSAtMC4wMDAxODEyNjUgMC4wMDA1ODE5NTQgTCAtMC4wMDAxODEyNjUgLTEwLjY2NzU3OCBDIC0wLjAwMDE4MTI2NSAtMTIuODM4MjQxIDEuNzYwNzc0IC0xNC41OTUyNTcgMy45MzE0MzcgLTE0LjU5NTI1NyBMIDUuNDk5MzU4IC0xNC41OTUyNTcgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgMTIyLjcxODkzLCAxNi4xOTE5ODMpIi8+CgoKPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjcyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYigwJSwgNjAuMzk4ODY1JSwgNjcuMjk4ODg5JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxNjYwNDcgMC4wMDA1MDA4OTQgTCAtMC4wMDE2NjA0NyA2Ljg3MDk4NSBDIC0wLjAwMTY2MDQ3IDkuMDQxNjQ4IDEuNzU5Mjk1IDEwLjgwMjYwNCAzLjkyOTk1OCAxMC44MDI2MDQgTCA2LjkyMDAzNyAxMC44MDI2MDQgQyA5LjA5MDcgMTAuODAyNjA0IDEwLjg1MTY1NiA5LjA0MTY0OCAxMC44NTE2NTYgNi44NzA5ODUgTCAxMC44NTE2NTYgMC4wMDA1MDA4OTQgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgMTUxLjMzMzY3OCwgMzAuNjQ4OTM0KSIvPgoKPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjcyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYigwJSwgNjAuMzk4ODY1JSwgNjcuMjk4ODg5JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gMC4wMDAyNDcwNTIgMC4wMDA1MDA4OTQgTCAwLjAwMDI0NzA1MiAxMC42MTc0NDcgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgMTMyLjQ1Mjg4LCAzMC42NDg5MzQpIi8+CjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS43MjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDYwLjM5ODg2NSUsIDY3LjI5ODg4OSUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIC0wLjAwMTUxMTQgMC4wMDE5NTY2MSBMIDUuMTgyODY4IDAuMDAxOTU2NjEgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgMTIyLjk1NDYyNCwgMTkuODg0NzUzKSIvPgoKPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjcyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYigwJSwgNjAuMzk4ODY1JSwgNjcuMjk4ODg5JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxNTUyNTIgLTAuMDAxMjMyNjcgTCAtMC4wMDE1NTI1MiA2Ljc2Mjg4NSBDIC0wLjAwMTU1MjUyIDguOTMzNTQ4IDEuNzU5NDAzIDEwLjY5NDUwNCAzLjkzMDA2NiAxMC42OTQ1MDQgTCA0LjQ0MjIwMSAxMC42OTQ1MDQgQyA2LjYxNjgwNCAxMC42OTQ1MDQgOC4zNzM4MiA4LjkzMzU0OCA4LjM3MzgyIDYuNzYyODg1IEwgOC4zNzM4MiAtMC4wMDEyMzI2NyAiIHRyYW5zZm9ybT0ibWF0cml4KDAuOTkxNTYsIDAsIDAsIC0wLjk5MTU2LCA4Ny4xODkwMzksIDMwLjU0MTc0NikiLz4KCgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuNzI2IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0ibWl0ZXIiIHN0cm9rZT0icmdiKDAlLCA2MC4zOTg4NjUlLCA2Ny4yOTg4ODklKSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTSAwLjAwMTE5ODYzIC0wLjAwMTIzMjY3IEwgMC4wMDExOTg2MyA2Ljc2Mjg4NSBDIDAuMDAxMTk4NjMgOC45MzM1NDggMS43NTgyMTUgMTAuNjk0NTA0IDMuOTMyODE3IDEwLjY5NDUwNCBMIDQuNDQ0OTUyIDEwLjY5NDUwNCBDIDYuNjE1NjE1IDEwLjY5NDUwNCA4LjM3NjU3MSA4LjkzMzU0OCA4LjM3NjU3MSA2Ljc2Mjg4NSBMIDguMzc2NTcxIC0wLjAwMTIzMjY3ICIgdHJhbnNmb3JtPSJtYXRyaXgoMC45OTE1NiwgMCwgMCwgLTAuOTkxNTYsIDk1LjQ5ODgxMSwgMzAuNTQxNzQ2KSIvPgoKPHBhdGggZmlsbD0icmdiKDAlLCA2MC4zOTg4NjUlLCA2Ny4yOTg4ODklKSIgc3Ryb2tlLXdpZHRoPSIxLjcyNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYigwJSwgNjAuMzk4ODY1JSwgNjcuMjk4ODg5JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxNjg3MTkgMC4wMDAwMTc3OTc5IEMgLTAuMDAxNjg3MTkgLTAuMzI2OTYxIC0wLjI2NTYzNCAtMC41OTQ4NDYgLTAuNTkyNjEyIC0wLjU5NDg0NiBDIC0wLjkyMzUzIC0wLjU5NDg0NiAtMS4xODc0NzYgLTAuMzI2OTYxIC0xLjE4NzQ3NiAwLjAwMDAxNzc5NzkgQyAtMS4xODc0NzYgMC4zMjY5OTYgLTAuOTIzNTMgMC41OTQ4ODIgLTAuNTkyNjEyIDAuNTk0ODgyIEMgLTAuMjY1NjM0IDAuNTk0ODgyIC0wLjAwMTY4NzE5IDAuMzI2OTk2IC0wLjAwMTY4NzE5IDAuMDAwMDE3Nzk3OSBaIE0gLTAuMDAxNjg3MTkgMC4wMDAwMTc3OTc5ICIgdHJhbnNmb3JtPSJtYXRyaXgoMC45OTE1NiwgMCwgMCwgLTAuOTkxNTYsIDEzMi44NzY2NzMsIDE2Ljc4MTI2OCkiLz4KPHBhdGggZmlsbD0icmdiKDk3LjQ5OTA4NCUsIDQ1Ljg5OTk2MyUsIDAlKSIgc3Ryb2tlLXdpZHRoPSIxLjQ3OSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYig5Ny40OTkwODQlLCA0NS44OTk5NjMlLCAwJSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxMjQzMzkgMC4wMDA1NzMyNzIgQyAtMC4wMDEyNDMzOSAtMC4zMjY0MDUgLTAuMjY1MTkgLTAuNTk0MjkxIC0wLjU5MjE2OCAtMC41OTQyOTEgQyAtMC45MjMwODYgLTAuNTk0MjkxIC0xLjE4NzAzMiAtMC4zMjY0MDUgLTEuMTg3MDMyIDAuMDAwNTczMjcyIEMgLTEuMTg3MDMyIDAuMzI3NTUyIC0wLjkyMzA4NiAwLjU5NTQzNyAtMC41OTIxNjggMC41OTU0MzcgQyAtMC4yNjUxOSAwLjU5NTQzNyAtMC4wMDEyNDMzOSAwLjMyNzU1MiAtMC4wMDEyNDMzOSAwLjAwMDU3MzI3MiBaIE0gLTAuMDAxMjQzMzkgMC4wMDA1NzMyNzIgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MTU2LCAwLCAwLCAtMC45OTE1NiwgODMuNTQwMjk1LCAyNS4zMDEzNSkiLz4KPC9nPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzkuODQ4OTAyNDg4NzA4NSAtNS43NjUyODM1ODM4MzE3ODc1KSBzY2FsZSgwLjQ1NDg1NzEzNzA4MjEzMTI3KSIgPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1LjkwNTM2OTg4NDgzODI3IDMxLjEzNDY4NzM2ODI4MzA1KSByb3RhdGUoLTUpIHRyYW5zbGF0ZSgtMzMuNTY1MTAxNjIzNTM1MTU2IC0yOC4zMTcwNTA5MzM4Mzc4OSkiID48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTcuOTYyOTk5MzQzODcyMDcgLTI0LjA4NDYwMDQ0ODYwODQpIiA+PGcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KCjxwYXRoIGZpbGw9InJnYig5Ny40OTkwODQlLCA0NS44OTk5NjMlLCAwJSkiIHN0cm9rZS13aWR0aD0iNy43OTQiIHN0cm9rZS1saW5lY2FwPSJidXR0IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2U9InJnYig5Ny40OTkwODQlLCA0NS44OTk5NjMlLCAwJSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxMTA3MDEgLTAuMDAxMzQ5MDkgQyAwLjIxMTE2NSAtMS41ODE1OTcgLTAuODk3MzY3IC0zLjAzNjA1MyAtMi40ODE1NDUgLTMuMjQ4MzI1IEMgLTQuMDYxNzkzIC0zLjQ2MDU5NyAtNS41MTYyNDkgLTIuMzUyMDY1IC01LjcyODUyMSAtMC43Njc4ODcgQyAtNS45NDA3OTMgMC44MTIzNiAtNC44MjgzMzEgMi4yNjY4MTcgLTMuMjQ4MDgzIDIuNDc5MDg5IEMgLTEuNjY3ODM2IDIuNjkxMzYxIC0wLjIxMzM3OSAxLjU4MjgyOSAtMC4wMDExMDcwMSAtMC4wMDEzNDkwOSBaIE0gLTAuMDAxMTA3MDEgLTAuMDAxMzQ5MDkgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MzcxMywgMCwgMCwgLTAuOTkzNzEzLCA2Ny42NTczNSwgNDMuMTYyNzIyKSIvPgoKPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI3Ljc5NCIgc3Ryb2tlLWxpbmVjYXA9ImJ1dHQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0icmdiKDcuMDk5OTE1JSwgNzQuNDk5NTEyJSwgNzkuOTk4Nzc5JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAwMjAwNjA0IC0wLjAwMTQwOTIxIEwgOS40MjYyNTEgOS45ODcxNyBDIDExLjQyNzExMSAxMi4xMDk4OSAxNC44NDMxMTkgMTEuOTc2MjM3IDE2LjY3ODg3OSA5LjcwODA3MSBMIDI0LjA2NTE2IDAuNTgwMzczIEMgMjUuODkzMDU4IC0xLjY3NiAyOS4yODE1NDkgLTEuODE3NTE0IDMxLjI5NDIwMiAwLjI3Mzc1OCBDIDMzLjE4MTA2NSAyLjIzOTI0IDM2LjMxNzk3NCAyLjI1MTAzMyAzOC4yMjA1NiAwLjMwNTIwNiBMIDQ2LjE0OTMxNCAtNy44MzE4ODkgIiB0cmFuc2Zvcm09Im1hdHJpeCgwLjk5MzcxMywgMCwgMCwgLTAuOTkzNzEzLCAzMy4xOTE2MDYsIDU5LjY1ODc1NikiLz4KCjxwYXRoIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iNy43OTQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIgc3Ryb2tlPSJyZ2IoMCUsIDM0LjA5ODgxNiUsIDQwLjM5OTE3JSkiIHN0cm9rZS1vcGFjaXR5PSIxIiBzdHJva2UtbWl0ZXJsaW1pdD0iMTAiIGQ9Ik0gLTAuMDAxMDc1NiAtMC4wMDAzNjM2NTkgTCAtMTEuNDU1OTA0IC0wLjAwMDM2MzY1OSBDIC0yMS43Nzg2MTUgLTAuMDAwMzYzNjU5IC0zMC4xNDc2MzcgOC4zNjg2NTggLTMwLjE0NzYzNyAxOC42OTEzNjkgTCAtMzAuMTQ3NjM3IDMwLjE0NjE5OCBDIC0zMC4xNDc2MzcgNDAuNDcyODQgLTIxLjc3ODYxNSA0OC44NDE4NjIgLTExLjQ1NTkwNCA0OC44NDE4NjIgTCAtMC4wMDEwNzU2IDQ4Ljg0MTg2MiBDIDEwLjMyNTU2NiA0OC44NDE4NjIgMTguNjk0NTg4IDQwLjQ3Mjg0IDE4LjY5NDU4OCAzMC4xNDYxOTggTCAxOC42OTQ1ODggMTguNjkxMzY5IEMgMTguNjk0NTg4IDguMzY4NjU4IDEwLjMyNTU2NiAtMC4wMDAzNjM2NTkgLTAuMDAxMDc1NiAtMC4wMDAzNjM2NTkgWiBNIC0wLjAwMTA3NTYgLTAuMDAwMzYzNjU5ICIgdHJhbnNmb3JtPSJtYXRyaXgoMC45OTM3MTMsIDAsIDAsIC0wLjk5MzcxMywgNjIuMTEwNDQ0LCA3Ni42NTk3OTUpIi8+Cgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQuNjQ4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0icmdiKDAlLCAzNC4wOTg4MTYlLCA0MC4zOTkxNyUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIC0wLjAwMDc3OTAwNSAwLjAwMDM0ODE0IEwgMS4xNjI3ODYgMC4wMDAzNDgxNCAiIHRyYW5zZm9ybT0ibWF0cml4KDAuOTkzNzEzLCAwLCAwLCAtMC45OTM3MTMsIDIyLjY2MDkzLCA1OS41OTAxOSkiLz4KPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSI0LjY0OCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2U9InJnYigwJSwgMzQuMDk4ODE2JSwgNDAuMzk5MTclKSIgc3Ryb2tlLW9wYWNpdHk9IjEiIHN0cm9rZS1taXRlcmxpbWl0PSIxMCIgZD0iTSAwLjAwMDcwNDE2NCAwLjAwMTkyMjAxIEwgMy42ODAwODYgMC4wMDE5MjIwMSAiIHRyYW5zZm9ybT0ibWF0cml4KDAuOTkzNzEzLCAwLCAwLCAtMC45OTM3MTMsIDIwLjE1OTQ1NywgNTIuMjQwMTkxKSIvPgo8cGF0aCBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjQuNjQ4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZT0icmdiKDAlLCAzNC4wOTg4MTYlLCA0MC4zOTkxNyUpIiBzdHJva2Utb3BhY2l0eT0iMSIgc3Ryb2tlLW1pdGVybGltaXQ9IjEwIiBkPSJNIC0wLjAwMDc3OTAwNSAwLjAwMTA0OTc0IEwgMS4xNjI3ODYgMC4wMDEwNDk3NCAiIHRyYW5zZm9ybT0ibWF0cml4KDAuOTkzNzEzLCAwLCAwLCAtMC45OTM3MTMsIDIyLjY2MDkzLCA0NS4xOTYzNTYpIi8+CjwvZz48L2c+PC9nPjwvZz48L2c+PC9zdmc+"><select id="arco-language" aria-label="Idioma / Language"><option value="pt-BR">Português</option><option value="en">English</option></select></header>
+<h3 data-en="Stay in the loop">Acompanhe o Arco Motion</h3>
+<p data-en="Choose how you’d like to hear from us.">Escolha como você quer acompanhar o projeto.</p>
+<form id="arco-signup" action="https://gmail.us3.list-manage.com/subscribe/post?u=aeec8b8069c6c0677034f85d6&amp;id=5a977f290f&amp;f_id=00e2d7e0f0" method="post" target="_blank" rel="noopener">
+<label><span data-en="Email">E-mail</span><input type="email" name="EMAIL" autocomplete="email" required></label>
+<fieldset id="arco-interests"><legend data-en="I’m interested in">Tenho interesse em</legend>
+<label><input type="checkbox" name="group[14224][2]" value="2"> <span data-en="Getting news and updates">Acompanhar novidades</span></label>
+<label><input type="checkbox" name="group[14224][4]" value="4"> <span data-en="Getting notified at launch">Receber o aviso de lançamento</span></label>
+<label><input type="checkbox" name="group[14224][1]" value="1" id="arco-beta" aria-controls="arco-details"> <span data-en="Testing the beta">Testar o beta</span></label>
+</fieldset>
+<fieldset id="arco-details" hidden disabled><legend data-en="Beta application">Inscrição para o beta</legend>
+<label><span data-en="Full name">Nome completo</span><input name="FNAME" autocomplete="name" maxlength="255" required></label>
+<label><span data-en="Which device will you use?">Em qual dispositivo você quer testar?</span>
+<select name="BETADEV" required><option value="" data-en="Select a device">Selecione</option><option>iPhone</option><option>iPad</option><option value="iPhone e iPad" data-en="Both">Ambos</option></select></label>
+<label><span data-en="Professional profile or portfolio link">Link de perfil profissional ou portfólio</span><input type="url" name="BETAPROF" maxlength="255" placeholder="https://" required></label>
+<small data-en="An Instagram, LinkedIn, Behance or personal website link is fine. We’ll review your profile before sending an invitation, subject to availability.">Pode ser Instagram, LinkedIn, Behance ou site pessoal. Vamos revisar seu perfil antes de enviar o convite, conforme a disponibilidade de vagas.</small>
+<label><span data-en="What would you like to animate?">O que você gostaria de animar?</span><textarea name="BETAIDEIA" maxlength="255" rows="2" required></textarea></label>
+<label><input type="checkbox" name="BETAFEED" value="Sim" required> <span data-en="I can test the app on my own project and share feedback.">Posso testar o app em um projeto meu e compartilhar minhas impressões.</span></label>
+</fieldset>
+<small data-en="Your information is sent to Mailchimp. Arco Motion uses it to contact you about your choices. You can unsubscribe at any time.">Seus dados são enviados ao Mailchimp. O Arco Motion usa esses dados para falar sobre as opções que você marcou. Você pode cancelar a inscrição a qualquer momento.</small>
+<div aria-hidden="true" style="position:absolute;left:-5000px"><input type="text" name="b_aeec8b8069c6c0677034f85d6_5a977f290f" tabindex="-1" autocomplete="off"></div>
+<button type="submit" data-en="Register interest">Registrar interesse</button>
+<p id="arco-message" role="status"></p>
+</form>
+</div>
     </div>
   </div>
 </section>
@@ -98,12 +412,48 @@
 
 <footer>
   <div class="wrap">
-    <img src="assets/arco-motion-fundo-escuro.svg" width="382" height="100" alt="Arco Motion">
+    <img src="assets/brandlab-assinatura.svg" width="179" height="34" alt="Arco Motion">
     <p>Protótipo do site de lançamento. As ilustrações em movimento são estudos originais para revisar composição: não são obras de artistas, nem gravações ou exportações do aplicativo.</p>
   </div>
 </footer>
 
 <script src="js/scenes.js"></script>
 <script src="js/app.js"></script>
+<script>
+(() => {
+const registration = document.querySelector('.arco-registration');
+
+const language = document.querySelector('#arco-language');
+const beta = document.querySelector('#arco-beta');
+const details = document.querySelector('#arco-details');
+const message = document.querySelector('#arco-message');
+const interests = document.querySelector('#arco-interests');
+const signup = document.querySelector('#arco-signup');
+const labels = Array.from(registration.querySelectorAll('[data-en]'), element =>
+  ({element, pt: element.textContent, en: element.dataset.en}));
+language.addEventListener('change', () => {
+  registration.lang = language.value;
+  labels.forEach(({element, pt, en}) => {
+    element.textContent = language.value === 'en' ? en : pt;
+  });
+  message.textContent = '';
+});
+signup.addEventListener('change', () => {
+  details.hidden = details.disabled = !beta.checked;
+  message.textContent = '';
+});
+signup.addEventListener('submit', event => {
+  const english = language.value === 'en';
+  if (!interests.querySelector(':checked')) {
+    event.preventDefault();
+    message.textContent = english ? 'Choose at least one option.' : 'Escolha pelo menos uma opção.';
+    beta.focus();
+    return;
+  }
+  message.textContent = english ? 'Mailchimp opens in another tab to show the result.' : 'O Mailchimp abre em outra aba para mostrar o resultado.';
+});
+
+})();
+</script>
 </body>
 </html>
