@@ -35,14 +35,19 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
 .arco-registration :focus-visible{outline:3px solid #007189;outline-offset:3px}
 .arco-registration #arco-message:not(:empty){margin-top:12px}
 .arco-registration{text-align:left;background-color:#fff}
-#historia .founder-story{margin:0 auto;padding:clamp(24px,5vw,48px)}
+#historia .founder-story{margin:0 auto;padding:clamp(24px,5vw,48px);background:#c9e8ea;color:#011f24;border:0;display:grid;grid-template-columns:minmax(96px,136px) minmax(0,1fr);gap:clamp(18px,4vw,32px);align-items:start}
+#historia .founder-story figure{margin:20px 0 0;border-color:#007189}
+#historia .founder-story figcaption,#historia .founder-story figcaption strong{color:#01363d}
+.founder-portrait{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+@media(max-width:540px){#historia .founder-story{grid-template-columns:1fr}.founder-portrait{width:108px}}
 body.landing main > section.s{padding-block:clamp(88px,12vw,164px)}
 body.landing main > section.hero:first-child{padding-top:clamp(44px,7vw,88px)}
 .section-cta{margin-top:clamp(48px,8vw,96px);justify-content:center}
 body.landing main .cta > .btn{min-height:44px;padding-inline:18px;font-size:15px;line-height:1.2}
 body.landing main .head > .cta:has(> .btn){margin-top:clamp(44px,7vw,80px)}
 body.landing main > #topo{padding-bottom:0}
-body.landing main > #kenburns{padding-top:0}
+body.landing main > #kenburns{padding-top:clamp(32px,5vw,48px)}
+body.landing main > .launch-invite{padding-bottom:calc(clamp(56px,9vw,116px) - clamp(32px,5vw,48px))}
 .launch-invite{display:grid;justify-items:center;gap:12px;text-align:center;padding:clamp(56px,9vw,116px) 16px;background:var(--bg)}
 body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
 </style>
@@ -101,13 +106,15 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
           <div class="chips" id="kb-chips" role="group" aria-label="Ir para o Frame (enquadramento)"></div></div>
       </div>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#historia">Conhecer a história do Arco Motion</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
 <section class="s" id="historia" aria-labelledby="h-historia">
   <div class="wrap">
     <div class="founder-story media">
+      <img class="founder-portrait" src="https://i0.wp.com/rowe.com.br/wp-content/uploads/2020/12/Foto_perfil_IMG_5839_b-copia.jpg?fit=338%2C338&amp;ssl=1" width="338" height="338" alt="Roberto Weigand" loading="lazy">
+      <div>
       <h2 id="h-historia">Por que eu criei o Arco Motion</h2>
       <figure>
         <blockquote>
@@ -116,7 +123,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
         <figcaption><strong>Roberto Weigand</strong><span>Ilustrador e criador do Arco Motion</span></figcaption>
       </figure>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#exemplos">Ver exemplos</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -133,7 +140,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       <p class="media-note">Galeria de estudos de movimento.</p>
     </div>
 
-    <div class="cta section-cta"><a class="btn" href="#recursos">Ver todos os recursos</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -142,24 +149,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
     <div class="head">
       <h2 id="h-destaques">O movimento segue o seu olhar.</h2>
       <p>Escolha os enquadramentos, desenhe o percurso, ajuste o ritmo e as pausas. Use camadas e parallax para dar profundidade à cena.</p>
-      <div class="cta"><a class="btn" href="#recursos">Explorar os recursos</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="s hero" id="introducao-recursos" aria-labelledby="h-recursos-page">
-  <div class="wrap">
-    <div class="head">
-      <h2 id="h-recursos-page">Explore os <span class="cy">recursos</span></h2>
-      <p>Experimente os estudos de enquadramento, percurso, ritmo e profundidade. As animações explicam esses conceitos com esquemas ilustrados.</p>
-      <nav class="cta landing-actions" aria-label="Explorar por assunto">
-        <a href="#kenburns">Enquadramento, percurso e ritmo</a>
-        <a href="#camadas">Camadas e parallax</a>
-        <a href="#midias">Formatos e fluxo de trabalho</a>
-        <a href="#templates">Templates e comunidade</a>
-        <a href="#ia">Inteligência artificial</a>
-        <a href="#exemplos">Galeria de exemplos</a>
-      </nav>
+      <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
     </div>
   </div>
 </section>
@@ -187,7 +177,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
         <li><b>Apresentação não destrutiva</b>O movimento age na exibição, não no desenho original.</li>
       </ul>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#tempo">Explorar tempo e fluidez</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -206,7 +196,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Esquemas animados para explicar a ideia, não capturas do aplicativo.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#camadas">Ver como funciona o parallax</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -225,7 +215,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
           <p class="cap">O estudo passa por quatro enquadramentos. Desligue o parallax e compare: sem ele, todas as camadas andam juntas.</p></div>
       </div>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#midias">Ver formatos para redes</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -241,7 +231,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       <div id="fmts-bar"></div>
       <p class="media-note">Proporções, não formatos de arquivo. Estudo ilustrado, sem publicação automática em nenhuma plataforma.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#tutorial">Ver o passo a passo</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -263,7 +253,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Esquemas ilustrativos feitos sobre uma obra de estudo. A exportação e as opções de compartilhamento são representações.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#atencao">Explorar a composição da cena</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -287,7 +277,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Estudos ilustrados. O GIF é um adesivo animado de exemplo, e o clipe é uma sequência de três imagens, não um vídeo importado.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#templates">Ver templates de movimento</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -307,7 +297,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Um de cada vez: ao iniciar um estudo, o anterior pausa. São estudos ilustrados, não os arquivos reais da biblioteca.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#comunidade">Explorar a comunidade</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -337,7 +327,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note"><b>Exemplos do estúdio.</b> Estes movimentos não vêm da comunidade: são estudos nossos, usados como amostra. Depois serão substituídos por filmes e movimentos reais, cada um com um link para o arquivo, para copiar e colar. Hoje não há comunidade integrada, autores, contagens nem arquivos para baixar nesta página.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#ia">Ver os recursos de IA</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -357,7 +347,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Ilustração do fluxo previsto, não uma função disponível. O prompt é um exemplo de texto e o movimento é um estudo ilustrado.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#recursos">Ver todos os recursos</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -375,7 +365,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Fonte: Hong, Cheung e Thong (2021), <i>Journal of the Association for Information Systems</i>.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#recursos">Conferir os recursos</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -383,7 +373,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
   <div class="wrap">
     <div class="head">
       <h2 id="h-interesse">Quer experimentar com suas obras?</h2>
-      <div class="cta"><a class="btn" href="#lista">Tenho interesse no Arco Motion</a></div>
+      <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
     </div>
   </div>
 </section>
@@ -412,7 +402,7 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
 </ul></section>
 </div>
 </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Escolher como acompanhar</a></div>
+    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
