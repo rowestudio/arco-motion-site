@@ -23,6 +23,8 @@ body.landing .top .brand img{max-width:100%;height:auto;width:clamp(154px,35vw,2
 .site-menu-panel a{display:block;padding:10px 12px;color:var(--text);text-decoration:none;border-radius:7px}
 .site-menu-panel a:hover,.site-menu-panel a:focus-visible{background:var(--bg)}
 @media(prefers-reduced-motion:no-preference){.site-menu[open] .site-menu-panel{animation:arco-menu-in .18s ease-out}@keyframes arco-menu-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}}
+.signup-invite{display:grid;justify-items:center;gap:12px;text-align:center}
+body.landing .signup-invite .hat{margin:0}
 body.landing .hat{font-size:14px;font-weight:400;letter-spacing:.18em}
 body.landing .hat::before{content:none}
 body.landing main h1,body.landing main h2{letter-spacing:-.015em;line-height:1.14}
@@ -123,7 +125,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
           <div class="chips" id="kb-chips" role="group" aria-label="Ir para o Frame (enquadramento)"></div></div>
       </div>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -140,7 +141,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
         <figcaption><strong>Roberto Weigand</strong><span>Ilustrador e criador do Arco Motion</span></figcaption>
       </figure>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -157,7 +157,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       <p class="media-note">Galeria de estudos de movimento.</p>
     </div>
 
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -184,7 +183,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
         <li><b>Apresentação não destrutiva</b>O movimento age na exibição, não no desenho original.</li>
       </ul>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -203,7 +201,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Esquemas animados para explicar a ideia, não capturas do aplicativo.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -222,7 +219,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
           <p class="cap">O estudo passa por quatro enquadramentos. Desligue o parallax e compare: sem ele, todas as camadas andam juntas.</p></div>
       </div>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -238,7 +234,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       <div id="fmts-bar"></div>
       <p class="media-note">Proporções, não formatos de arquivo. Estudo ilustrado, sem publicação automática em nenhuma plataforma.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -260,7 +255,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Esquemas ilustrativos feitos sobre uma obra de estudo. A exportação e as opções de compartilhamento são representações.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -284,7 +278,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Estudos ilustrados. O GIF é um adesivo animado de exemplo, e o clipe é uma sequência de três imagens, não um vídeo importado.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -304,7 +297,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Um de cada vez: ao iniciar um estudo, o anterior pausa. São estudos ilustrados, não os arquivos reais da biblioteca.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -334,7 +326,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note"><b>Exemplos do estúdio.</b> Estes movimentos não vêm da comunidade: são estudos nossos, usados como amostra. Depois serão substituídos por filmes e movimentos reais, cada um com um link para o arquivo, para copiar e colar. Hoje não há comunidade integrada, autores, contagens nem arquivos para baixar nesta página.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -354,7 +345,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Ilustração do fluxo previsto, não uma função disponível. O prompt é um exemplo de texto e o movimento é um estudo ilustrado.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -372,7 +362,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
       </div>
       <p class="media-note">Fonte: Hong, Cheung e Thong (2021), <i>Journal of the Association for Information Systems</i>.</p>
     </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
   </div>
 </section>
 
@@ -380,7 +369,6 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
   <div class="wrap">
     <div class="head">
       <h2 id="h-interesse">Quer experimentar com suas obras?</h2>
-      <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
     </div>
   </div>
 </section>
@@ -409,7 +397,10 @@ body.landing .launch-invite .hat,.launch-invite .cta{margin:0}
 </ul></section>
 </div>
 </div>
-    <div class="cta section-cta"><a class="btn" href="#lista">Inscreva-se</a></div>
+    <div class="cta section-cta signup-invite">
+      <p class="hat">Participe do lançamento</p>
+      <a class="btn" href="#lista">Inscreva-se</a>
+    </div>
   </div>
 </section>
 
