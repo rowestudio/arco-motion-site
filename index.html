@@ -31,6 +31,7 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
 .arco-registration :focus-visible{outline:3px solid #007189;outline-offset:3px}
 .arco-registration #arco-message:not(:empty){margin-top:12px}
 .arco-registration{text-align:left;background-color:#fff}
+#historia .founder-story{margin:0 auto;padding:clamp(24px,5vw,48px)}
 </style>
 </head>
 <body class="landing">
@@ -42,6 +43,7 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
       <img src="assets/brandlab-assinatura.svg" width="179" height="34" alt="Arco Motion">
     </a>
     <nav class="nav landing-nav" aria-label="Páginas">
+      <a href="#kenburns">Ken Burns</a>
       <a href="#exemplos">Exemplos</a>
       <a href="#recursos">Recursos</a>
       <a href="#lista">Lançamento</a>
@@ -56,13 +58,45 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
     <div class="head">
       <p class="hat">Portfólio em movimento</p>
       <h1 id="h-hero">Sua obra. Seu olhar. <span class="cy">Agora em movimento.</span></h1>
-      <p>Transforme ilustrações, fotos e outras obras prontas em conteúdo em movimento. Escolha o que mostrar, por onde o olhar passa e onde ele faz uma pausa.</p>
+      <p>Com o Arco Motion, você transforma as obras prontas do seu portfólio em filmes curtos para compartilhar. Uma ilustração, uma fotografia ou uma pintura pode ser o ponto de partida.</p>
+      <p>Escolha o primeiro enquadramento e guie a câmera pela imagem. Aproxime-se de um detalhe, passe por outros pontos ou faça uma pausa onde vale a pena olhar com calma.</p>
     <div class="cta landing-actions"><a class="btn" href="#lista">Quero testar o beta</a><a href="#recursos">Ver recursos</a></div>
     </div>
     <div class="media">
       <div class="player" data-motion="hero" data-aspect="16/9" data-id="hero" data-autoplay="1" data-title="Estudo de movimento: câmera percorrendo uma paisagem ilustrada"></div>
       <p class="rm" role="note">Movimento reduzido está ativo no seu aparelho: nada começa sozinho. Use o botão de reproduzir quando quiser.</p>
       <p class="media-note">Estudo conceitual de movimento de câmera sobre uma ilustração.</p>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="kenburns" aria-labelledby="h-kb">
+  <div class="wrap">
+    <div class="head">
+      <p class="hat">Enquadramentos</p>
+      <h2 id="h-kb">Ken Burns. <span class="sub">Livre e com controle.</span></h2>
+      <p>A maioria dos programas de Ken Burns trabalha com apenas dois enquadramentos: um de partida e um de chegada. No Arco é livre e com controle. Use vários enquadramentos da mesma obra. Por enquanto, são até 30 Frames por filme. Você pode girar cada um e construir movimentos em curva. O olhar passa por onde você quer, na sequência que você decide. No estudo abaixo, quatro.</p>
+    </div>
+    <div class="media">
+      <div class="pair">
+        <div><div class="ovwrap sq" id="kb-ov"></div><p class="cap"><b>Uma obra quadrada</b> para um filme retangular: o formato da imagem não precisa ser o do filme. Os quatro Frames 16:9 entram um a um, são selecionados e escalados juntos, e então o filme toca. Ao reproduzir, o retângulo claro mostra a câmera.</p></div>
+        <div><div class="player" id="kb-pl" data-motion="kenburns" data-aspect="16/9" data-title="Estudo de movimento: quatro enquadramentos da mesma obra"></div>
+          <div class="chips" id="kb-chips" role="group" aria-label="Ir para o Frame (enquadramento)"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="historia" aria-labelledby="h-historia">
+  <div class="wrap">
+    <div class="founder-story media">
+      <h2 id="h-historia">Por que eu criei o Arco Motion</h2>
+      <figure>
+        <blockquote>
+          <p>Eu queria mostrar minhas ilustrações em movimento nas redes sociais. Queria escolher por onde a câmera passa, de que detalhe ela se aproxima e onde para um pouco. As ferramentas que encontrei eram complicadas demais pro que eu queria fazer ou limitadas demais pra me dar esse controle. Aí resolvi criar a minha.</p>
+        </blockquote>
+        <figcaption><strong>Roberto Weigand</strong><span>Ilustrador e criador do Arco Motion</span></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -79,15 +113,7 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
       <div id="tabpanels"></div>
       <p class="media-note">Galeria de estudos de movimento.</p>
     </div>
-    <section class="founder-story" id="historia" aria-labelledby="h-historia">
-      <h2 id="h-historia">Por que eu criei o Arco Motion</h2>
-      <figure>
-        <blockquote>
-          <p>Eu queria mostrar minhas ilustrações em movimento nas redes sociais. Queria escolher por onde a câmera passa, de que detalhe ela se aproxima e onde para um pouco. As ferramentas que encontrei eram complicadas demais pro que eu queria fazer ou limitadas demais pra me dar esse controle. Aí resolvi criar a minha.</p>
-        </blockquote>
-        <figcaption><strong>Roberto Weigand</strong><span>Ilustrador e criador do Arco Motion</span></figcaption>
-      </figure>
-    </section>
+
   </div>
 </section>
 
@@ -145,22 +171,7 @@ body.landing main > section.s:nth-of-type(even){background:#01363d;--panel:#011f
   </div>
 </section>
 
-<section class="s" id="kenburns" aria-labelledby="h-kb">
-  <div class="wrap">
-    <div class="head">
-      <p class="hat">Enquadramentos</p>
-      <h2 id="h-kb">Ken Burns. <span class="sub">Livre e com controle.</span></h2>
-      <p>A maioria dos programas de Ken Burns trabalha com apenas dois enquadramentos: um de partida e um de chegada. No Arco é livre e com controle. Use vários enquadramentos da mesma obra. Por enquanto, são até 30 Frames por filme. Você pode girar cada um e construir movimentos em curva. O olhar passa por onde você quer, na sequência que você decide. No estudo abaixo, quatro.</p>
-    </div>
-    <div class="media">
-      <div class="pair">
-        <div><div class="ovwrap sq" id="kb-ov"></div><p class="cap"><b>Uma obra quadrada</b> para um filme retangular: o formato da imagem não precisa ser o do filme. Os quatro Frames 16:9 entram um a um, são selecionados e escalados juntos, e então o filme toca. Ao reproduzir, o retângulo claro mostra a câmera.</p></div>
-        <div><div class="player" id="kb-pl" data-motion="kenburns" data-aspect="16/9" data-title="Estudo de movimento: quatro enquadramentos da mesma obra"></div>
-          <div class="chips" id="kb-chips" role="group" aria-label="Ir para o Frame (enquadramento)"></div></div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section class="s" id="mao" aria-labelledby="h-mao">
   <div class="wrap">
