@@ -61,13 +61,18 @@ const interests = document.querySelector('#interests');
 const signup = document.querySelector('#signup');
 const labels = Array.from(document.querySelectorAll('[data-en]'), element =>
   ({element, pt: element.textContent, en: element.dataset.en}));
-language.addEventListener('change', () => {
+function applyLanguage() {
   document.documentElement.lang = language.value;
   labels.forEach(({element, pt, en}) => {
     element.textContent = language.value === 'en' ? en : pt;
   });
   message.textContent = '';
-});
+}
+language.addEventListener('change', applyLanguage);
+if (new URLSearchParams(window.location.search).get('lang') === 'en') {
+  language.value = 'en';
+}
+applyLanguage();
 signup.addEventListener('change', () => {
   details.hidden = details.disabled = !beta.checked;
   message.textContent = '';
