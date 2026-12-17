@@ -126,7 +126,11 @@
   </footer>
   <script>
     const languageButtons = document.querySelectorAll('[data-language]');
+    const signupLink = document.querySelector('.join');
+    const signupUrl = new URL(signupLink.href);
     function updateLanguageButtons() {
+      signupUrl.searchParams.set('lang', document.documentElement.lang);
+      signupLink.href = signupUrl.href;
       for (const button of languageButtons) {
         button.setAttribute('aria-pressed', String(button.dataset.language === document.documentElement.lang));
       }
